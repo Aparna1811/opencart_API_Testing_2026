@@ -1,0 +1,159 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "John Doe",
+      "age": 18,
+      "grade": "12th",
+      "subjects": [
+        "Math",
+        "Physics",
+        "English"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Jane Smith",
+      "age": 17,
+      "grade": "11th",
+      "subjects": [
+        "Biology",
+        "Chemistry",
+        "History"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "David Johnson",
+      "age": 16,
+      "grade": "10th",
+      "subjects": [
+        "Computer Science",
+        "Spanish",
+        "Art"
+      ]
+    },
+    {
+      "name": "Jane Smith",
+      "age": 17,
+      "grade": "11th",
+      "subjects": [
+        "Biology",
+        "Chemistry",
+        "History"
+      ],
+      "id": "pWQP1KbjIOs"
+    },
+    {
+      "name": "Lalith Doe",
+      "age": 18,
+      "grade": "12th",
+      "subjects": [
+        "Math",
+        "Physics",
+        "English"
+      ],
+      "id": "FYrnUB85P6o"
+    },
+    {
+      "name": "John Doe",
+      "age": 18,
+      "grade": "12th",
+      "subjects": [
+        "Math",
+        "Physics",
+        "English"
+      ],
+      "id": "JBhy4H73gBU"
+    },
+    {
+      "name": "John Doe",
+      "age": 18,
+      "grade": "12th",
+      "subjects": [
+        "Math",
+        "Physics",
+        "English"
+      ],
+      "id": "B9zeemx4fHU"
+    },
+    {
+      "name": "John Doe",
+      "age": 18,
+      "grade": "12th",
+      "subjects": [
+        "Math",
+        "Physics",
+        "English"
+      ],
+      "id": "fJR7Kt-MaT0"
+    },
+    {
+      "name": "John Doe",
+      "age": 18,
+      "grade": "12th",
+      "subjects": [
+        "Math",
+        "Physics",
+        "English"
+      ],
+      "id": "rKFPmu9trrc"
+    },
+    {
+      "name": "John Doe",
+      "age": 18,
+      "grade": "12th",
+      "subjects": [
+        "Math",
+        "Physics",
+        "English"
+      ],
+      "id": "vdN-SmPfPZI"
+    },
+    {
+      "name": "Jane Smith",
+      "age": 17,
+      "grade": "11th",
+      "subjects": [
+        "Biology",
+        "Chemistry",
+        "History"
+      ],
+      "id": "DRohpseDREw"
+    },
+    {
+      "name": "Jane Smith",
+      "age": 17,
+      "grade": "11th",
+      "subjects": [
+        "Biology",
+        "Chemistry",
+        "History"
+      ],
+      "id": "Oxc4ZBFzBns"
+    },
+    {
+      "name": "Jane Smith",
+      "age": 17,
+      "grade": "11th",
+      "subjects": [
+        "Biology",
+        "Chemistry",
+        "History"
+      ],
+      "id": "N0R6mCK5MKc"
+    },
+    {
+      "name": "Jane Smith",
+      "age": 17,
+      "grade": "11th",
+      "subjects": [
+        "Biology",
+        "Chemistry",
+        "History"
+      ],
+      "id": "jy52BRCDpR0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
